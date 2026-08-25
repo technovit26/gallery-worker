@@ -1,0 +1,11 @@
+name = "gallery-worker"
+main = "src/index.js"
+compatibility_date = "2026-08-20"
+
+routes = [
+  { pattern = "api.techno.cdn.a2ys.dev/*", zone_name = "a2ys.dev" }
+]
+
+[[r2_buckets]]
+binding = "GALLERY_BUCKET"
+bucket_name = "techno-gallery"
